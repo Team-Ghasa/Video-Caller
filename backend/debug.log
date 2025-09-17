@@ -1,0 +1,315 @@
+Watching for file changes with StatReloader
+Not Found: /
+[33mHTTP GET / 404 [0.22, 127.0.0.1:64793][0m
+Not Found: /favicon.ico
+[33mHTTP GET /favicon.ico 404 [0.02, 127.0.0.1:64793][0m
+[32mHTTP GET /admin 301 [0.01, 127.0.0.1:64793][0m
+[32mHTTP GET /admin/ 302 [0.03, 127.0.0.1:64793][0m
+[mHTTP GET /admin/login/?next=/admin/ 200 [0.21, 127.0.0.1:64793][0m
+[mHTTP GET /static/admin/css/base.css 200 [0.27, 127.0.0.1:64793][0m
+[mHTTP GET /static/admin/css/responsive.css 200 [0.27, 127.0.0.1:64801][0m
+[mHTTP GET /static/admin/css/dark_mode.css 200 [0.28, 127.0.0.1:64794][0m
+[mHTTP GET /static/admin/css/login.css 200 [0.30, 127.0.0.1:64800][0m
+[mHTTP GET /static/admin/js/nav_sidebar.js 200 [0.03, 127.0.0.1:64793][0m
+[mHTTP GET /static/admin/css/nav_sidebar.css 200 [0.30, 127.0.0.1:64799][0m
+[mHTTP GET /static/admin/js/theme.js 200 [0.30, 127.0.0.1:64802][0m
+[32mHTTP POST /admin/login/?next=/admin/ 302 [0.53, 127.0.0.1:64802][0m
+[mHTTP GET /admin/ 200 [0.06, 127.0.0.1:64802][0m
+[mHTTP GET /static/admin/css/dashboard.css 200 [0.03, 127.0.0.1:64802][0m
+[mHTTP GET /static/admin/img/icon-addlink.svg 200 [0.03, 127.0.0.1:64799][0m
+[mHTTP GET /static/admin/img/icon-changelink.svg 200 [0.03, 127.0.0.1:64793][0m
+[mHTTP GET /admin/chat/block/ 200 [0.18, 127.0.0.1:64793][0m
+[mHTTP GET /static/admin/css/changelists.css 200 [0.02, 127.0.0.1:64793][0m
+[mHTTP GET /static/admin/js/jquery.init.js 200 [0.04, 127.0.0.1:64800][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.05, 127.0.0.1:64799][0m
+[mHTTP GET /static/admin/js/core.js 200 [0.05, 127.0.0.1:64794][0m
+[mHTTP GET /static/admin/js/admin/RelatedObjectLookups.js 200 [0.06, 127.0.0.1:64801][0m
+[mHTTP GET /static/admin/js/actions.js 200 [0.05, 127.0.0.1:64793][0m
+[mHTTP GET /static/admin/img/search.svg 200 [0.02, 127.0.0.1:64801][0m
+[mHTTP GET /static/admin/js/urlify.js 200 [0.05, 127.0.0.1:64800][0m
+[mHTTP GET /static/admin/js/prepopulate.js 200 [0.05, 127.0.0.1:64799][0m
+[mHTTP GET /static/admin/js/vendor/jquery/jquery.js 200 [0.14, 127.0.0.1:64802][0m
+[mHTTP GET /static/admin/js/vendor/xregexp/xregexp.js 200 [0.11, 127.0.0.1:64794][0m
+[mHTTP GET /static/admin/js/filters.js 200 [0.03, 127.0.0.1:64802][0m
+[mHTTP GET /static/admin/img/tooltag-add.svg 200 [0.02, 127.0.0.1:64802][0m
+[mHTTP GET /admin/chat/chatmessage/ 200 [0.03, 127.0.0.1:64802][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64802][0m
+[mHTTP GET /admin/chat/chatsession/ 200 [0.03, 127.0.0.1:64802][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:64802][0m
+[mHTTP GET /admin/chat/report/ 200 [0.04, 127.0.0.1:64802][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64802][0m
+[mHTTP GET /admin/chat/user/ 200 [0.08, 127.0.0.1:51875][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:51875][0m
+[mHTTP GET /static/admin/img/icon-no.svg 200 [0.02, 127.0.0.1:51876][0m
+[mHTTP GET /static/admin/img/sorting-icons.svg 200 [0.02, 127.0.0.1:51876][0m
+[mHTTP OPTIONS /api/auth/register/ 200 [0.00, 127.0.0.1:49689][0m
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 42, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 253, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+        request, *callback_args, **callback_kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 493, in thread_handler
+    return func(*args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\generics.py", line 190, in post
+    return self.create(request, *args, **kwargs)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Videochar\backend\chat\views.py", line 27, in create
+    token, created = Token.objects.get_or_create(user=user)
+                     ^^^^^^^^^^^^^
+AttributeError: type object 'Token' has no attribute 'objects'
+[35;1mHTTP POST /api/auth/register/ 500 [0.72, 127.0.0.1:49689][0m
+Bad Request: /api/auth/register/
+[31;1mHTTP POST /api/auth/register/ 400 [0.02, 127.0.0.1:49689][0m
+Bad Request: /api/auth/register/
+[31;1mHTTP POST /api/auth/register/ 400 [0.02, 127.0.0.1:49689][0m
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 42, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 253, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+        request, *callback_args, **callback_kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 493, in thread_handler
+    return func(*args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\generics.py", line 190, in post
+    return self.create(request, *args, **kwargs)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Videochar\backend\chat\views.py", line 27, in create
+    token, created = Token.objects.get_or_create(user=user)
+                     ^^^^^^^^^^^^^
+AttributeError: type object 'Token' has no attribute 'objects'
+[35;1mHTTP POST /api/auth/register/ 500 [0.54, 127.0.0.1:49689][0m
+[mHTTP GET /admin/chat/user/ 200 [0.04, 127.0.0.1:57013][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:57013][0m
+[mHTTP POST /admin/chat/user/ 200 [0.10, 127.0.0.1:57013][0m
+[mHTTP GET /static/admin/js/cancel.js 200 [0.04, 127.0.0.1:57013][0m
+[32mHTTP POST /admin/chat/user/ 302 [0.07, 127.0.0.1:57013][0m
+[mHTTP GET /admin/chat/user/ 200 [0.03, 127.0.0.1:57013][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:57013][0m
+[mHTTP GET /static/admin/img/icon-yes.svg 200 [0.02, 127.0.0.1:57013][0m
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 42, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 253, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+        request, *callback_args, **callback_kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\asgiref\sync.py", line 493, in thread_handler
+    return func(*args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\asiva\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\generics.py", line 190, in post
+    return self.create(request, *args, **kwargs)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Videochar\backend\chat\views.py", line 27, in create
+    token, created = Token.objects.get_or_create(user=user)
+                     ^^^^^^^^^^^^^
+AttributeError: type object 'Token' has no attribute 'objects'
+[35;1mHTTP POST /api/auth/register/ 500 [0.50, 127.0.0.1:49689][0m
+D:\Videochar\backend\videochat\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Bad Request: /api/auth/register/
+[31;1mHTTP POST /api/auth/register/ 400 [0.02, 127.0.0.1:58863][0m
+[mHTTP GET /admin/chat/user/ 200 [0.10, 127.0.0.1:58868][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:58868][0m
+[mHTTP POST /admin/chat/user/ 200 [0.06, 127.0.0.1:58868][0m
+[32mHTTP POST /admin/chat/user/ 302 [0.06, 127.0.0.1:58868][0m
+[mHTTP GET /admin/chat/user/ 200 [0.03, 127.0.0.1:58868][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:58868][0m
+[mHTTP POST /api/auth/register/ 201 [0.53, 127.0.0.1:58863][0m
+[mHTTP OPTIONS /api/matchmaking/start/ 200 [0.00, 127.0.0.1:58863][0m
+[mHTTP POST /api/matchmaking/start/ 200 [0.05, 127.0.0.1:58863][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:58879]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:58879]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:58879]
+[mHTTP GET /admin/chat/user/1/change/ 200 [0.35, 127.0.0.1:58868][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:58884][0m
+[mHTTP GET /static/admin/js/prepopulate_init.js 200 [0.41, 127.0.0.1:58884][0m
+[mHTTP GET /static/admin/css/forms.css 200 [0.54, 127.0.0.1:58868][0m
+[mHTTP GET /static/admin/js/calendar.js 200 [0.55, 127.0.0.1:58869][0m
+[mHTTP GET /static/admin/js/SelectBox.js 200 [0.55, 127.0.0.1:58881][0m
+[mHTTP GET /static/admin/js/admin/DateTimeShortcuts.js 200 [0.55, 127.0.0.1:58882][0m
+[mHTTP GET /static/admin/js/SelectFilter2.js 200 [0.64, 127.0.0.1:58883][0m
+[mHTTP GET /static/admin/css/widgets.css 200 [0.12, 127.0.0.1:58868][0m
+[mHTTP GET /static/admin/js/change_form.js 200 [0.03, 127.0.0.1:58883][0m
+[mHTTP GET /static/admin/img/icon-calendar.svg 200 [0.03, 127.0.0.1:58881][0m
+[mHTTP GET /static/admin/img/icon-unknown-alt.svg 200 [0.03, 127.0.0.1:58882][0m
+[mHTTP GET /static/admin/img/icon-clock.svg 200 [0.03, 127.0.0.1:58869][0m
+[mHTTP GET /static/admin/img/selector-icons.svg 200 [0.03, 127.0.0.1:58868][0m
+[mHTTP GET /static/admin/img/icon-unknown.svg 200 [0.04, 127.0.0.1:58883][0m
+[32mHTTP POST /admin/chat/user/1/change/ 302 [0.05, 127.0.0.1:58883][0m
+[mHTTP GET /admin/chat/user/ 200 [0.04, 127.0.0.1:58883][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.03, 127.0.0.1:58883][0m
+[mHTTP GET /admin/chat/user/5/change/ 200 [0.06, 127.0.0.1:58883][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58883][0m
+[32mHTTP POST /admin/chat/user/5/change/ 302 [0.04, 127.0.0.1:58883][0m
+[mHTTP GET /admin/chat/user/ 200 [0.04, 127.0.0.1:58883][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:58883][0m
+[mHTTP POST /api/matchmaking/start/ 200 [0.04, 127.0.0.1:58863][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:58911]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:58911]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:58911]
+[mHTTP GET /admin/chat/user/ 200 [0.03, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/userpreference/ 200 [0.03, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/chatsession/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/authtoken/tokenproxy/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/auth/group/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/block/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/chatmessage/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/chatsession/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/report/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/userpreference/ 200 [0.03, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/user/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP POST /api/matchmaking/start/ 200 [0.05, 127.0.0.1:58944][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:58947]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:58947]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:58947]
+[mHTTP GET /admin/chat/chatmessage/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/chatmessage/ 200 [0.03, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/chatmessage/ 200 [0.03, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP GET /admin/chat/chatsession/ 200 [0.04, 127.0.0.1:58935][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:58935][0m
+[mHTTP POST /api/matchmaking/start/ 200 [0.05, 127.0.0.1:59007][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:59010]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:59010]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:59010]
+Watching for file changes with StatReloader
+[mHTTP POST /api/matchmaking/start/ 200 [0.05, 127.0.0.1:64097][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:64100]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:64100]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:64100]
+[mHTTP POST /api/matchmaking/start/ 200 [0.06, 127.0.0.1:51401][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:51404]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:51404]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:51404]
+[mHTTP POST /api/matchmaking/start/ 200 [0.05, 127.0.0.1:56453][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:56456]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:56456]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:56456]
+D:\Videochar\backend\videochat\settings.py changed, reloading.
+Watching for file changes with StatReloader
+[mHTTP POST /api/matchmaking/start/ 200 [0.31, 127.0.0.1:61975][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:61978]
+WebSocket REJECT /ws/matchmaking/ [127.0.0.1:61978]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:61978]
+D:\Videochar\backend\chat\consumers.py changed, reloading.
+Watching for file changes with StatReloader
+[mHTTP POST /api/matchmaking/start/ 200 [0.03, 127.0.0.1:58759][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:57186]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:57186]
+D:\Videochar\backend\videochat\settings.py changed, reloading.
+Watching for file changes with StatReloader
+[mHTTP POST /api/matchmaking/start/ 200 [0.05, 127.0.0.1:53237][0m
+[mHTTP POST /api/matchmaking/start/ 200 [0.03, 127.0.0.1:53238][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:53242]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:53242]
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:53247]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:53247]
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+[mHTTP POST /api/matchmaking/start/ 200 [0.06, 127.0.0.1:53286][0m
+WebSocket HANDSHAKING /ws/matchmaking/ [127.0.0.1:53289]
+WebSocket DISCONNECT /ws/matchmaking/ [127.0.0.1:53289]
+Not Found: /
+[33mHTTP GET / 404 [0.02, 127.0.0.1:53305][0m
+Not Found: /favicon.ico
+[33mHTTP GET /favicon.ico 404 [0.01, 127.0.0.1:53305][0m
+Not Found: /static/admin/img/icon-deletelink.svg
