@@ -313,3 +313,48 @@ Not Found: /
 Not Found: /favicon.ico
 [33mHTTP GET /favicon.ico 404 [0.01, 127.0.0.1:53305][0m
 Not Found: /static/admin/img/icon-deletelink.svg
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /
+[33mHTTP GET / 404 [0.34, 127.0.0.1:63697][0m
+Not Found: /favicon.ico
+[33mHTTP GET /favicon.ico 404 [0.01, 127.0.0.1:63697][0m
+[32mHTTP GET /admin 301 [0.02, 127.0.0.1:63697][0m
+[32mHTTP GET /admin/ 302 [0.04, 127.0.0.1:63697][0m
+[mHTTP GET /admin/login/?next=/admin/ 200 [0.30, 127.0.0.1:63697][0m
+[mHTTP GET /static/admin/css/base.css 200 [0.29, 127.0.0.1:63697][0m
+[mHTTP GET /static/admin/js/nav_sidebar.js 200 [0.03, 127.0.0.1:63697][0m
+[mHTTP GET /static/admin/css/responsive.css 200 [0.34, 127.0.0.1:53194][0m
+[mHTTP GET /static/admin/css/login.css 200 [0.35, 127.0.0.1:62375][0m
+[mHTTP GET /static/admin/css/dark_mode.css 200 [0.36, 127.0.0.1:50554][0m
+[mHTTP GET /static/admin/css/nav_sidebar.css 200 [0.36, 127.0.0.1:53831][0m
+[mHTTP GET /static/admin/js/theme.js 200 [0.35, 127.0.0.1:53441][0m
+[mHTTP POST /admin/login/?next=/admin/ 200 [0.53, 127.0.0.1:53441][0m
+Watching for file changes with StatReloader
+[mHTTP GET /admin/login/?next=/admin/ 200 [0.04, 127.0.0.1:58146][0m
+[mHTTP GET /admin/login/?next=/admin/ 200 [0.01, 127.0.0.1:58146][0m
+[mHTTP GET /admin/login/?next=/admin/ 200 [0.01, 127.0.0.1:58146][0m
+[mHTTP POST /admin/login/?next=/admin/ 200 [0.20, 127.0.0.1:58146][0m
+[mHTTP POST /admin/login/?next=/admin/ 200 [0.20, 127.0.0.1:58146][0m
+[32mHTTP POST /admin/login/?next=/admin/ 302 [0.23, 127.0.0.1:58146][0m
+[mHTTP GET /admin/ 200 [0.03, 127.0.0.1:58146][0m
+[mHTTP GET /static/admin/css/dashboard.css 200 [0.06, 127.0.0.1:58146][0m
+[mHTTP GET /static/admin/img/icon-addlink.svg 200 [0.07, 127.0.0.1:60817][0m
+[mHTTP GET /static/admin/img/icon-changelink.svg 200 [0.07, 127.0.0.1:49238][0m
+[mHTTP GET /admin/chat/block/ 200 [0.11, 127.0.0.1:49238][0m
+[mHTTP GET /static/admin/css/changelists.css 200 [0.02, 127.0.0.1:49238][0m
+[mHTTP GET /admin/jsi18n/ 200 [0.03, 127.0.0.1:63077][0m
+[mHTTP GET /static/admin/js/prepopulate.js 200 [0.03, 127.0.0.1:60817][0m
+[mHTTP GET /static/admin/js/core.js 200 [0.04, 127.0.0.1:58777][0m
+[mHTTP GET /static/admin/js/admin/RelatedObjectLookups.js 200 [0.04, 127.0.0.1:58146][0m
+[mHTTP GET /static/admin/js/urlify.js 200 [0.03, 127.0.0.1:49238][0m
+[mHTTP GET /static/admin/img/search.svg 200 [0.01, 127.0.0.1:58146][0m
+[mHTTP GET /static/admin/js/jquery.init.js 200 [0.03, 127.0.0.1:63077][0m
+[mHTTP GET /static/admin/js/actions.js 200 [0.03, 127.0.0.1:58777][0m
+[mHTTP GET /static/admin/js/vendor/jquery/jquery.js 200 [0.11, 127.0.0.1:51175][0m
+[mHTTP GET /static/admin/js/vendor/xregexp/xregexp.js 200 [0.10, 127.0.0.1:60817][0m
+[mHTTP GET /static/admin/js/filters.js 200 [0.02, 127.0.0.1:51175][0m
+[mHTTP GET /static/admin/img/tooltag-add.svg 200 [0.02, 127.0.0.1:60817][0m
+C:\Users\mkaka\Downloads\website\Video-Caller\backend\videochat\asgi.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
